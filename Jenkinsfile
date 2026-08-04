@@ -14,12 +14,12 @@ pipeline {
         }
         stage('Install Dependencies') {
             steps {
-                sh 'npm install'
+                bat 'npm install'
             }
         }
         stage('Build React Project') {
             steps {
-                sh 'npm run build'
+                bat 'npm run build'
             }
         }
         stage('Archive Build') {
